@@ -1,3 +1,3 @@
 # login-page
 
-This is the landing page. LOL.
+This is a landing page. LOL.
